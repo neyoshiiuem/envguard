@@ -1,0 +1,14 @@
+- id: envguard-check
+  name: envguard check
+  description: Validate a .env file against env.schema.toml.
+  entry: envguard check
+  language: python
+  pass_filenames: false
+  files: (^|/)(\.env(\..+)?|env\.schema\.toml)$
+
+- id: envguard-scan
+  name: envguard scan
+  description: Block commits of dotenv files that contain likely secrets.
+  entry: envguard scan
+  language: python
+  files: (^|/)\.env(\..+)?$
