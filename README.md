@@ -19,12 +19,12 @@ quotes, escapes, `export` prefixes, comments and multiline values.
 ## Install
 
 ```console
-git clone https://github.com/hthoaqn/envguard
+git clone https://github.com/neyoshiiuem/envguard
 cd envguard
 pip install .
 ```
 
-Or install straight from Git: `pipx install git+https://github.com/hthoaqn/envguard`.
+Or install straight from Git: `pipx install git+https://github.com/neyoshiiuem/envguard`.
 
 ## Usage
 
@@ -199,7 +199,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.13"
-      - run: pip install git+https://github.com/hthoaqn/envguard
+      - run: pip install git+https://github.com/neyoshiiuem/envguard
       # The committed example must not contain real secrets.
       - run: envguard scan .env.example
       # Validate the real deploy config, e.g. stored as a multi-line repository secret.
@@ -216,7 +216,7 @@ jobs:
 
 ```yaml
 repos:
-  - repo: https://github.com/hthoaqn/envguard
+  - repo: https://github.com/neyoshiiuem/envguard
     rev: main  # pin to a tag or commit SHA
     hooks:
       - id: envguard-scan    # block commits of dotenv files containing likely secrets
